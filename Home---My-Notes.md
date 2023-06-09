@@ -3,7 +3,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 ![image](https://github.com/tonyruco/run-devops/assets/6761066/93278127-7146-4121-a908-ded8b884a51d)
 
 # Steps:
-1. Created docker images,
+1. Create docker images,
 1. Compose docker containers and tested them,
 1. Deploy these docker container images on local Kubernetes clusters,
 1. Push our image to ACR,
