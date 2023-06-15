@@ -13,4 +13,4 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 ***
 
 ## Create docker images
-> 1. Clone or fork https://github.com/aspnetrun/run-devops
+1. Clone or fork https://github.com/aspnetrun/run-devops
