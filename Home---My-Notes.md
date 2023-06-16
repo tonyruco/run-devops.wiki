@@ -17,5 +17,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 ### Local Development
 - Running in VS
- - Cannot 
- - Issue with Client connecting to API & Mongo DB
+ - To run cloned solution host needs .NET 5
+ - Should be able runnable with Docker from VS but encountered these issues:
+   - Port conflicts among containers (http client reaching api)
+   - Issue with Client connecting to API & Mongo DB
