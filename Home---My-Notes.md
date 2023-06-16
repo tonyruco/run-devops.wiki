@@ -16,5 +16,6 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 1. Clone or fork https://github.com/aspnetrun/run-devops
 
 ### Local Development
-- Running in VS with Docker doesnt fully work
+- Running in VS
+ - Cannot 
  - Issue with Client connecting to API & Mongo DB
