@@ -24,3 +24,6 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
    - Running VS with DockerComponse project as the start up works
      - Note: Encountered issue when running the first time. Resolved after re-starting PC.
  
+### Verify successfully deployment
+- Browse to API swagger URL
+- Browse to UI and ensure Products page retrieves data from API
