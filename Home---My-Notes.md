@@ -22,5 +22,5 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
      - Port conflicts among containers (http client reaching api)
      - Issue with Client connecting to API & Mongo DB
    - Running VS with DockerComponse project as the start up works
-     Note: Encountered issue when running the first time. Resolved after re-starting PC.
+     - Note: Encountered issue when running the first time. Resolved after re-starting PC.
  
