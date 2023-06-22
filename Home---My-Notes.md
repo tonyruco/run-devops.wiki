@@ -57,7 +57,13 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
         - kubectl get all
     
    - Update k8s manifest file (or just use those in aks folder)
-      - Ensure to modify ACR in image path
+      - Modify ACR image path in manifest yaml files
+   - Apply manifests and verify
+      - kubectl apply -f .\aks
+      - kubectl get all
+      - Verify API and UI instances
+
+
 
 
 
