@@ -2,6 +2,10 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 ![image](https://github.com/tonyruco/run-devops/assets/6761066/93278127-7146-4121-a908-ded8b884a51d)
 
+### Verify successfully deployment
+- Browse to API swagger URL
+- Browse to UI and ensure Products page retrieves data from API
+
 ### Steps:
 1. Create docker images,
 1. Compose docker containers and tested them,
@@ -9,12 +13,6 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 1. Push our image to ACR,
 1. Shifting deployment to the cloud Azure Kubernetes Services (AKS),
 1. Update microservices with zero-downtime deployments
-
-***
-
-### Verify successfully deployment
-- Browse to API swagger URL
-- Browse to UI and ensure Products page retrieves data from API
 
 ### Create docker images
 1. Clone or fork https://github.com/aspnetrun/run-devops
