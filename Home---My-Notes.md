@@ -45,7 +45,13 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
    - docker tag imageName:tag myacrName/acrRepoName:tag
    - docker push myacrName/acrRepoName:tag
       - Confirm list: az acr repository list -name myacrName -output table
-   - az aks create -resource-group resourceGroupName -name myAKSClusterName -node-count 1 -generate-ssh-keys -attach-acr myacrName
+   - az aks create -resource-group resourceGroupName -name myAKSClusterName -node-count 1 -generate-ssh-keys -attach-acr myacrName //To create AKS instance
+   - Install kubectl cli, ** verify if needed when k8s is istalled through Docker Desktop
+      - kubectl get nodes
+      - kubectl get all
+   - Update k8s manifest file (or just use those in aks folder)
+      - Ensure to modify ACR in image path
+   - kube
 
 
 
