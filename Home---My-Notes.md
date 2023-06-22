@@ -49,6 +49,8 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
    - Prep connection from local to AKS
      - Install kubectl cli, *verify if needed when k8s is installed through Docker Desktop
         - az aks install-cli
+     - Get AKS cluster credentials to connect from kubectl
+        - az aks get-credentials —resource-group myResourceGroup —name myAKSCluster
      - Switch k8s context:
         - kubectl config get-contexts
         - kubectl config use-context myAKSCluster
