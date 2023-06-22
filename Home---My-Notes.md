@@ -30,7 +30,15 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 ### Deploy with K8S on Docker Desktop
 - Create hub.docker.com repository
 - Run on command line console (Cmder, etc)
+   - docker login
    - Docker tag image with hub.docker.com repository name
+      - Docker images //To see all images
+      - Docker ps -a //To see all active images
    - Docker push image to hub.docker.com repository, confirm on hub.docker.com portal
-
+   - Make changes on cloned repo yaml files under k8s to point to hub.docker.com repository image
+   - kubectl apply -f .\k8s to create all resources
+      - kubectl delete -f .\k8s  //To delete before applying again
+      - kubectl get all //To verify resources status
+      - see kubectl command to look at logs, event, debug for issues
+   
 
