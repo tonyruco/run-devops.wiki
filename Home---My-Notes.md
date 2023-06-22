@@ -40,7 +40,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 ### Deploy to Azure AKS K8S trough ACR
    - Install Azure CLI, then run in console (Cmder, etc)
    - az login
-   - az group create -name resourceGroupName -location westeurope      //To create azure resource name
+   - az group create --location westus --resource-group aks      //To create azure resource name
    - az acr create -resource-group resourceGroupName -name myacrName -sku Basic  //To create ACR azure resource
    - docker tag imageName:tag myacrName/acrRepoName:tag
    - docker push myacrName/acrRepoName:tag
