@@ -37,4 +37,10 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
       - kubectl get all //To verify resources status
       - see kubectl command to look at logs, event, debug for issues
    
+### Deploy to Azure AKS K8S trough ACR
+   - Install Azure CLI, then run in console (Cmder, etc)
+   - az login
+   - az group create -name resourceGroupName -location westeurope      //To create azure resource name
+   - az acr create -resource-group resourceGroupName -name myacr -sku Basic  //To create ACR azure resource
+   - docker tag imageName:tag acrName/acrRepositoryName:tag
 
