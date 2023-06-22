@@ -14,10 +14,9 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 1. Shifting deployment to the cloud Azure Kubernetes Services (AKS),
 1. Update microservices with zero-downtime deployments
 
-### Create docker images
-1. Clone or fork https://github.com/aspnetrun/run-devops
-
-### Local Development
+### Local Development and local dev deployment
+#### Create docker images
+- Clone or fork https://github.com/aspnetrun/run-devops
 - Run in Visual Studio
    - Running locally required host to have .NET 5 installed
    - Running with Docker from VS should work but encountered these issues:
