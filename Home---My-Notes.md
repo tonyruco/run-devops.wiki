@@ -12,6 +12,10 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 ***
 
+### Verify successfully deployment
+- Browse to API swagger URL
+- Browse to UI and ensure Products page retrieves data from API
+
 ## Create docker images
 1. Clone or fork https://github.com/aspnetrun/run-devops
 
@@ -23,7 +27,9 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
      - Issue with Client connecting to API & Mongo DB
    - Running VS with DockerComponse project as the start up works
      - Note: Encountered issue when running the first time. Resolved after re-starting PC.
- 
-### Verify successfully deployment
-- Browse to API swagger URL
-- Browse to UI and ensure Products page retrieves data from API
+### Deploy with K8S on Docker Desktop
+- Create hub.docker.com repository
+- Run on command line console (Cmder, etc)
+   - Docker tag image with hub.docker.com repository name
+   - Docker push image to hub.docker.com repository
+
