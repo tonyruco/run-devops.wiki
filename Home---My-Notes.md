@@ -6,7 +6,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - Browse to API swagger URL
 - Browse to UI and ensure Products page retrieves data from API
 
-### Steps:
+### Steps Overview
 1. Create docker images,
 1. Compose docker containers and tested them,
 1. Deploy these docker container images on local Kubernetes clusters,
