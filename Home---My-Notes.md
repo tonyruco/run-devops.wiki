@@ -41,6 +41,11 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
    - Install Azure CLI, then run in console (Cmder, etc)
    - az login
    - az group create -name resourceGroupName -location westeurope      //To create azure resource name
-   - az acr create -resource-group resourceGroupName -name myacr -sku Basic  //To create ACR azure resource
-   - docker tag imageName:tag acrName/acrRepositoryName:tag
+   - az acr create -resource-group resourceGroupName -name myacrName -sku Basic  //To create ACR azure resource
+   - docker tag imageName:tag myacrName/acrRepoName:tag
+   - docker push myacrName/acrRepoName:tag
+      - Confirm list: az acr repository list -name myacrName -output table
+   - az aks create -resource-group resourceGroupName -name myAKSClusterName -node-count 1 -generate-ssh-keys -attach-acr myacrName
+
+
 
