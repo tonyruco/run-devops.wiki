@@ -31,5 +31,6 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - Create hub.docker.com repository
 - Run on command line console (Cmder, etc)
    - Docker tag image with hub.docker.com repository name
-   - Docker push image to hub.docker.com repository
+   - Docker push image to hub.docker.com repository, confirm on hub.docker.com portal
+
 
