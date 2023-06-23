@@ -42,6 +42,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
    - az login
    - az group create --location westus --resource-group aks      //To create azure resource name
    - az acr create -resource-group resourceGroupName -name myacrName -sku Basic  //To create ACR azure resource
+       - az acr login --name acrtony   //To set up login to created ACR
    - docker tag imageName:tag myacrName/acrRepoName:tag
    - docker push myacrName/acrRepoName:tag
       - Confirm list: az acr repository list -name myacrName -output table
