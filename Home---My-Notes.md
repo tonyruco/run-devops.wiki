@@ -65,7 +65,8 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
       - kubectl get all
       - Verify API and UI instances
 
-
+### Helpful additional commands
+- docker container prune
 
 
 
