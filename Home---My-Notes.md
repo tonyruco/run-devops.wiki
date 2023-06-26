@@ -69,6 +69,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 ### Helpful additional commands
 - docker container prune
 
-
+### Debugging
+## Cluster level
 
 
