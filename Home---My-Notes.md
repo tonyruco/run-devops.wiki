@@ -71,5 +71,12 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 ### Debugging
 #### Cluster level
+- kubectl cluster-info
+- kubectl cluster-info dump
+- kubectl get nodes
+- kubectl get componentstatus
+- kubectl get events
+
+
 
 
