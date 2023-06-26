@@ -99,3 +99,9 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 #### Blogs
 - https://isitobservable.io
+
+#### Learning K8S
+- https://www.reddit.com/r/kubernetes/top/?t=year
+- https://blog.devgenius.io/the-kubernetes-cluster-architecture-simplified-3c4a5fb41449
+- https://luispreciado.blog/posts/kubernetes/core-concepts/cluster-architecture
+- https://itnext.io/devops-big-picture-on-premises-d07f61d6c34c
