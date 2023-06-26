@@ -68,6 +68,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 ### Helpful additional commands
 - docker container prune
+- kubectl scale --replicas=2 deployment.apps/shoppingclient-deployment
 
 ### Debugging
 #### Cluster level
