@@ -77,6 +77,8 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - kubectl get componentstatus
 - kubectl get events
 
+#### Pods and container level
+- kubectl describe pod/mongo-deployment-5d456c788f-fxl74 
 
 
 
