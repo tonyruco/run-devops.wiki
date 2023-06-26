@@ -70,6 +70,9 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - docker container prune
 - kubectl scale --replicas=2 deployment.apps/shoppingclient-deployment
 
+### Automate deployments (CI/CD)
+- https://medium.com/aspnetrun/automate-deployments-with-ci-cd-pipelines-on-azure-devops-13a83d3dd67a
+
 ### Debugging
 #### Cluster level
 - kubectl cluster-info
