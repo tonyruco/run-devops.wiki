@@ -86,3 +86,6 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 #### Referenced online articles
 - https://www.airplane.dev/blog/debugging-your-kubernetes-cluster-pods-and-containers
 - https://kubernetes.io/docs/tasks/debug/debug-application/
+
+#### Blogs
+- https://isitobservable.io
