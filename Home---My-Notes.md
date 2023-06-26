@@ -91,6 +91,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - https://www.elastic.co/guide/en/cloud-on-k8s/1.2/k8s-troubleshooting-methods.html
 - https://www.tigera.io/learn/guides/kubernetes-monitoring/kubernetes-logging/
 - https://www.armosec.io/blog/debugging-in-kubernetes/
+- https://www.techtarget.com/searchitoperations/tip/How-do-you-debug-a-Kubernetes-service-deployment
 
 #### Blogs
 - https://isitobservable.io
