@@ -82,4 +82,6 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - kubectl describe pod/mongo-deployment-5d456c788f-fxl74 
 - kubectl exec -it demopod -- /bin/bash/
 
+#### Referenced online articles
+- https://www.airplane.dev/blog/debugging-your-kubernetes-cluster-pods-and-containers
 
