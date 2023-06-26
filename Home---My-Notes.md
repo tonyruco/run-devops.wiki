@@ -81,6 +81,7 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - kubectl get pods
 - kubectl describe pod/mongo-deployment-5d456c788f-fxl74 
 - kubectl exec -it demopod -- /bin/bash/
+- kubectl logs -f mongo-deployment-5d456c788f-fxl74
 
 #### Referenced online articles
 - https://www.airplane.dev/blog/debugging-your-kubernetes-cluster-pods-and-containers
