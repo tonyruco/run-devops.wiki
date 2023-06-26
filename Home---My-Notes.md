@@ -89,6 +89,8 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 - https://www.cncf.io/blog/2022/08/23/tracking-container-restarts-and-termination-events-in-kubernetes/#:%7E:text=Tracking%20why%20Pods%20fail,misconfigurations%20in%20the%20Pod%27s%20YAML.
 - https://www.datadoghq.com/blog/debug-kubernetes-pending-pods/
 - https://www.elastic.co/guide/en/cloud-on-k8s/1.2/k8s-troubleshooting-methods.html
+- https://www.tigera.io/learn/guides/kubernetes-monitoring/kubernetes-logging/
+- https://www.armosec.io/blog/debugging-in-kubernetes/
 
 #### Blogs
 - https://isitobservable.io
