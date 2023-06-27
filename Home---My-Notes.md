@@ -3,7 +3,8 @@ Notes based on these articles: https://medium.com/aspnetrun/deploying-net-micros
 ![image](https://github.com/tonyruco/run-devops/assets/6761066/93278127-7146-4121-a908-ded8b884a51d)
 
 ### Tools used
-- Docker Desktop (kubernetes enabled)
+- Azure account (Azure Visual Studio Enterprise Subscription or personal)
+- Docker Desktop (kubernetes enabled) & docker hub account
 - Visual Studio 2022, VS Code
 - Git, Github account
 - Command line (Cmder or preferred such as gitbash, powershell)
