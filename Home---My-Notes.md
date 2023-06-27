@@ -44,7 +44,7 @@ Notes based on these articles: https://medium.com/aspnetrun/deploying-net-micros
       - kubectl get all //To verify resources status
       - see kubectl command to look at logs, event, debug for issues
    
-### Deploy to Azure AKS K8S trough ACR
+### Deploy to Azure AKS K8S through ACR
    - Install Azure CLI, then run in console (Cmder, etc)
    - az login
    - az group create --location westus --resource-group aks      //To create azure resource name
