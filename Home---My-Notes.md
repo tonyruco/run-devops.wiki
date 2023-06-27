@@ -2,6 +2,11 @@ Notes based on https://medium.com/aspnetrun/deploying-net-microservices-to-azure
 
 ![image](https://github.com/tonyruco/run-devops/assets/6761066/93278127-7146-4121-a908-ded8b884a51d)
 
+### Tools used
+- Visual Studio 2022, VS Code
+- Git, Github account
+- Command line (Cmder or preferred such as gitbash, powershell)
+
 ### Verify successfully deployment
 - Browse to API swagger URL
 - Browse to UI and ensure Products page retrieves data from API
