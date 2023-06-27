@@ -28,7 +28,7 @@ Notes based on these articles: https://medium.com/aspnetrun/deploying-net-micros
    - Running with Docker from VS should work but encountered these issues:
      - Port conflicts among containers (http client reaching api)
      - Issue with Client connecting to API & Mongo DB
-   - Running VS with DockerComponse project as the start up works
+   - Running VS with DockerCompose project as the start up works
      - Note: Encountered issue when running the first time. Resolved after re-starting PC.
 ### Deploy with K8S on Docker Desktop
 - Create hub.docker.com repository
